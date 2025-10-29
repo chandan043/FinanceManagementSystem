@@ -16,3 +16,6 @@ logs/
 /target/
 # Env
 .env
+
+# Ignore nested build targets
+**/target/
