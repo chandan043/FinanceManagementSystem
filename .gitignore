@@ -1,1 +1,18 @@
 node_modules
+
+# macOS
+.DS_Store
+# Node
+node_modules/
+# Frontend node_modules
+frontend/node_modules/
+# IDEs
+.idea/
+.vscode/
+# Logs
+logs/
+*.log
+# Java
+/target/
+# Env
+.env
